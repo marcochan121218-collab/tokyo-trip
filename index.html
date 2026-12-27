@@ -101,8 +101,9 @@ button.nextTrans{width:100%;border:0;border-radius:14px;padding:12px;background:
 <div id="tab-food" style="display:none"><div class="card"><h3>🍽️ 美食推薦 <span class="jstBadge">🇯🇵 日本時間</span></h3><p style="font-size:12px;color:#888;margin:0">每天午餐 + 晚餐。1月1日晚餐有兩個選擇：壽司郎 + 立喰さくら寿司 (第2名)。</p></div><div id="foodList"></div></div>
 <div id="tab-hotel" style="display:none">
 <div class="card"><h3>✈️ 去程航班 CX542</h3><p style="font-size:13px;line-height:1.7">📅 2026年12月27日 (日)<br>🛫 HKG 16:30 (中國時間) → 🛬 HND 羽田 21:15 (🇯🇵 日本時間)<br>⏱️ 3小時45分，Boeing 777-300，5人，預訂 E8GYKJ<br>🛬 過關 + 領取行李：約 1.5 小時，22:45 (🇯🇵) 才出關<br>🚕 羽田 → 池袋：叫車，45-60分鐘，約 ¥11,000-¥13,000 /輛，記得預約 22:45 (🇯🇵)</p></div>
+<div class="card"><h3>✈️ 回程航班</h3><p style="font-size:13px;line-height:1.7">📅 2027年1月3日 (日)<br>🚕 07:00 (🇯🇵) Prince 出發 → 約 08:00 到羽田機場<br>🛫 10:00 (🇯🇵 日本時間) 羽田起飛 → 返香港<br>⚠️ 前一晚記得預約 07:00 叫車 Alphard，行李前一晚收好</p></div>
 <div class="card"><h3>🏨 酒店1 - Dormy Inn 池袋</h3><p style="font-size:13px;line-height:1.7">📍 東池袋 3-11-11<br>🕐 入住 15:00 (🇯🇵) / 退房 11:00 (🇯🇵)<br>♨️ 溫泉開到 01:00 (🇯🇵)</p><button class="big" onclick="openPop('dormy')">👀 點我看酒店詳細</button></div>
-<div class="card"><h3>🏨 酒店2 - Sunshine City Prince</h3><p style="font-size:13px;line-height:1.7">📍 東池袋 3-1-5，在 Sunshine City 裡面<br>🕐 入住 15:00 (🇯🇵) / 退房 11:00 (🇯🇵)</p><button class="big" onclick="openPop('prince')">👀 點我看酒店詳細</button></div>
+<div class="card"><h3>🏨 酒店2 - Sunshine City Prince</h3><p style="font-size:13px;line-height:1.7">📍 東池袋 3-1-5，在 Sunshine City 裡面<br>🕐 入住 15:00 (🇯🇵) / 退房 11:00 (🇯🇵)<br>🚕 1月3日 07:00 (🇯🇵) 退房出發去機場</p><button class="big" onclick="openPop('prince')">👀 點我看酒店詳細</button></div>
 <div class="card yakinikuCard"><h3>🥩 12月28日 燒肉店 - 燒肉 King 南池袋店</h3><p style="font-size:13px;line-height:1.7">📍 東京都豐島區南池袋 1-16-18 face 池袋 3F<br>📞 +81 50-1726-2428<br>🕐 每日 11:00-01:00 (🇯🇵)，最後入店 24:00<br>⚠️ 12月31日及1月1日店休<br>📅 預約：12月28日 18:30 (🇯🇵)，5個人，平板點餐 + 軌道送餐<br>💰 豪華套餐 ¥5,368 + 軟飲放題 ¥429 = ¥5,797 /大人，小學生半價，未讀小學免費</p></div>
 <div class="card yakinikuCard"><h3>🥩 1月2日 燒肉店 - 清江苑 池袋東口店</h3><p style="font-size:13px;line-height:1.7">📍 JR池袋東口走 2分鐘<br>🕐 11:30-23:00 (🇯🇵)<br>💰 高級套餐 ¥3,880，小學生半價<br>📅 1月2日 最後一晚大餐，5個人</p></div>
 </div>
@@ -125,7 +126,7 @@ button.nextTrans{width:100%;border:0;border-radius:14px;padding:12px;background:
 <div class="card"><h3>💰 預算計算機</h3><p style="font-size:13px">人數：<input id="people" type="number" value="5" style="width:60px;padding:6px;border-radius:10px;border:1px solid #eee"> 人</p><div id="moneyResult" style="font-size:13px;line-height:1.8"></div><button class="big" onclick="calcMoney()">🧮 點我算錢</button></div>
 <div class="card"><h3>🎫 KidZania 已買票</h3><p style="font-size:13px;line-height:1.7">📅 2026-12-29 第二部 16:00-21:00 (🇯🇵 日本時間)<br>👨‍👩‍👧 成人 x 3 + 兒童 x 2<br>📋 訂單 26KK221404355</p></div>
 <div class="card"><h3>🥩 燒肉 King 12月28日 預算</h3><p style="font-size:13px;line-height:1.7">豪華套餐 ¥5,368 + 軟飲放題 ¥429 = ¥5,797 /大人<br>小學生半價 ¥2,898，未讀小學免費，60歲以上減 ¥500<br>5人 (3大 + 2小學生) 約 ¥23,187</p></div>
-<div class="card"><h3>🚇 + 🚕 車費預算</h3><p style="font-size:13px;line-height:1.7">地鐵每人約 ¥1,100-¥1,500<br>叫車約 ¥30,000 /輛，5人分攤，每人約 ¥6,000<br>總車費每人約 ¥7,100-¥7,500</p></div>
+<div class="card"><h3>🚇 + 🚕 車費預算</h3><p style="font-size:13px;line-height:1.7">地鐵每人約 ¥1,100-¥1,500<br>叫車約 ¥30,000 /輛，5人分攤，每人約 ¥6,000<br>總車費每人約 ¥7,100-¥7,500<br>✈️ 1月3日 07:00 Prince → 羽田，約 ¥9,000-¥12,000 /輛</p></div>
 </div>
 <div class="popup" id="popup" onclick="if(event.target===this) closePop()"><div class="popupBox" id="popupBox"></div></div>
 
@@ -133,7 +134,7 @@ button.nextTrans{width:100%;border:0;border-radius:14px;padding:12px;background:
 function updateClocks(){let now=new Date();let fmt=(tz)=>new Intl.DateTimeFormat('zh-Hant',{timeZone:tz,hour:'2-digit',minute:'2-digit',hour12:false}).format(now);let cn=fmt('Asia/Shanghai');let jp=fmt('Asia/Tokyo');let el=document.getElementById('clockBox');if(el) el.innerHTML=`🇨🇳 中國 ${cn}<br>🇯🇵 日本 ${jp}`;}
 updateClocks();setInterval(updateClocks,30000);
 let days=[
-{date:'12月27日 (日)',title:'晚機到達日 · CX542 21:15 到羽田 · 領取行李 1.5小時',emoji:'✈️',nextTrans:{route:'羽田第3航廈 1F → Dormy Inn 池袋門口',time:'45-60分鐘，22:45 出發',fare:'約 ¥11,000-¥13,000 /輛',transfer:'不用換車'},legs:[
+{date:'12月27日 (日)',title:'晚機到達日 · CX542 21:15 到羽田 · 領取行李 1.5小時',emoji:'✈️',legs:[
 {route:'HKG 機場 → 羽田機場',time:'3小時45分，CX542 16:30 (🇨🇳) - 21:15 (🇯🇵)',fare:'機票已買',transfer:'直飛，不用換乘'},
 {route:'羽田機場 → 過關 + 領取行李',time:'約 1.5 小時，21:15-22:45 (🇯🇵)',fare:'¥0',transfer:'先過關，再拿行李，再買 Welcome Suica'},
 {route:'羽田第3航廈 1F → Dormy Inn 池袋門口',time:'45-60分鐘，22:45 (🇯🇵) 出發',fare:'約 ¥11,000-¥13,000 /輛',transfer:'不用換車，GO Taxi 預約 22:45，Alphard'},
@@ -146,7 +147,7 @@ let days=[
 ['🇯🇵 00:00','🏪 FamilyMart 2026 日本全家必吃 TOP20','免費拉麵已刪除，改去酒店樓下 FamilyMart。必吃：01 Famichiki 骨付雞 ¥248、02 北海道起司舒芙蕾 ¥360、03 香脆炸雞 ¥220、06 脆皮竹輪蝦天婦羅 ¥150、13 日式炸雞丸 ¥140，買幾樣返酒店食'],
 ['🇯🇵 00:30','😴 早一點睡','明天要早起去 Animate + Chiikawa，記得設鬧鐘']
 ]},
-{date:'12月28日 (一)',title:'Chiikawa + 花子君重點 [1/2] + 燒肉 King！',emoji:'🥩',nextTrans:{route:'池袋 → 豐洲，LaLaport / KidZania',time:'27分鐘，09:30 出發',fare:'¥252 /人，有樂町線',transfer:'不用換車'},legs:[
+{date:'12月28日 (一)',title:'Chiikawa + 花子君重點 [1/2] + 燒肉 King！',emoji:'🥩',legs:[
 {route:'Dormy Inn → Animate 池袋本店',time:'走路 7分鐘',fare:'¥0',transfer:'不用坐車，東口方向'},
 {route:'Animate → Chiikawa Park (Sunshine City Annex)',time:'走路 5-7分鐘',fare:'¥0',transfer:'不用坐車，沿 Sunshine 60 通道走'},
 {route:'Chiikawa Park → Chiikawa Restaurant (PARCO 7F)',time:'走路 8分鐘',fare:'¥0',transfer:'不用坐車，PARCO 在池袋站東口對面'},
@@ -164,7 +165,7 @@ let days=[
 ['🇯🇵 18:30','🍽️ 晚餐：🥩 燒肉 King 南池袋店 - 豪華套餐','地址：南池袋 1-16-18 face 池袋 3F，電話 +81 50-1726-2428。豪華套餐 ¥5,368 + 軟飲放題 ¥429 = ¥5,797 /大人，小學生半價'],
 ['🇯🇵 20:30','♨️ 回酒店泡溫泉','吃完回 Dormy 泡溫泉 + 免費冰棒']
 ]},
-{date:'12月29日 (二)',title:'KidZania 第二部 + LaLaport',emoji:'👩‍🚒',nextTrans:{route:'池袋 → 豐島園，哈利波特',time:'20分鐘，10:30 出發',fare:'約 ¥3,500 /輛，叫車',transfer:'不用換車'},legs:[
+{date:'12月29日 (二)',title:'KidZania 第二部 + LaLaport',emoji:'👩‍🚒',legs:[
 {route:'Dormy Inn → 池袋站',time:'走路 5分鐘',fare:'¥0',transfer:'不用坐車'},
 {route:'池袋站 Y09 → 豐洲站 Y22',time:'27分鐘，有樂町線',fare:'¥252 /人，Welcome Suica',transfer:'不用換車，3號月台，坐往新木場方向'},
 {route:'豐洲站 2號出口 → LaLaport 豐洲',time:'走路 3分鐘',fare:'¥0',transfer:'不用坐車'},
@@ -184,7 +185,7 @@ let days=[
 ['🇯🇵 18:30','🍽️ 晚餐：KidZania 園區內','RF1 炸雞 ¥600 / Pizza-La 披薩 ¥800'],
 ['🇯🇵 21:00','🚇 地鐵：豐洲 → 池袋','有樂町線，27分鐘，¥252 /人']
 ]},
-{date:'12月30日 (三)',title:'哈利波特 + 早餐 7:00-10:00',emoji:'🧙',nextTrans:{route:'池袋 → Puroland，多摩中心',time:'55-65分鐘，07:30 出發',fare:'約 ¥12,000-¥15,000 /輛，叫車',transfer:'不用換車'},legs:[
+{date:'12月30日 (三)',title:'哈利波特 + 早餐 7:00-10:00',emoji:'🧙',legs:[
 {route:'Dormy Inn → 豐島園 (哈利波特)',time:'20分鐘，叫車',fare:'約 ¥3,500 /輛',transfer:'不用換車，Dormy 門口上車，豐島園門口下車'},
 {route:'豐島園門口 → 哈利波特製片廠大廳',time:'走路 3分鐘',fare:'¥0',transfer:'不用坐車'},
 {route:'製片廠 → Backlot Cafe',time:'走路 5分鐘',fare:'¥0',transfer:'園區裡面走路'},
@@ -200,7 +201,7 @@ let days=[
 ['🇯🇵 18:30','🍽️ 晚餐：池袋 - 肉屋台所 池袋東口店','和牛燒肉吃到飽 ¥2,980 /人，90分鐘'],
 ['🇯🇵 20:00','🚕 叫車：池袋 → Dormy','25分鐘，約 ¥4,000 /輛']
 ]},
-{date:'12月31日 (四)',title:'三麗鷗彩虹樂園 + 淺草寺 + 花子君重點 [2/2]',emoji:'🎀',nextTrans:{route:'Prince → Sunshine City，搶福袋',time:'走路 5-8分鐘，06:00 出發',fare:'¥0，走路',transfer:'不用坐車'},legs:[
+{date:'12月31日 (四)',title:'三麗鷗彩虹樂園 + 淺草寺 + 花子君重點 [2/2]',emoji:'🎀',legs:[
 {route:'Dormy Inn → Puroland (多摩中心)',time:'55-65分鐘，叫車，07:30 出發',fare:'約 ¥12,000-¥15,000 /輛',transfer:'不用換車，提早 1 天預約'},
 {route:'Puroland 門口 → Puroland 入口',time:'走路 2分鐘',fare:'¥0',transfer:'不用坐車'},
 {route:'Puroland → 池袋 Prince',time:'55-65分鐘，叫車，15:00 出發',fare:'約 ¥12,000-¥15,000 /輛',transfer:'不用換車'},
@@ -223,7 +224,7 @@ let days=[
 ['🇯🇵 19:30','🍽️ 晚餐：池袋 - 麺創房 無敵家','花子君抽完才去吃晚餐。拉麵 ¥950-¥1,200，排隊約 20-30分鐘。'],
 ['🇯🇵 23:00','🎆 跨年倒數','在酒店房間看電視 / Sunshine 60 展望台看夜景。晚上只有 1°C，要穿最厚的外套']
 ]},
-{date:'1月1日 (五)',title:'陽光城搶福袋 第1天 + Sylvanian',emoji:'🧧',nextTrans:{route:'池袋 → 澀谷，澀谷 PARCO',time:'16分鐘，07:30 出發',fare:'¥209 /人，副都心線',transfer:'不用換車'},legs:[
+{date:'1月1日 (五)',title:'陽光城搶福袋 第1天 + Sylvanian',emoji:'🧧',legs:[
 {route:'Prince → Sunshine City',time:'走路 5-8分鐘，06:00 出發',fare:'¥0',transfer:'地下通道直達，記得帶暖暖包'},
 {route:'Sunshine City ALPA → Sylvanian (ALPA 2F)',time:'電梯 2分鐘',fare:'¥0',transfer:'同棟樓'},
 {route:'Sylvanian → Sunshine 60 展望台',time:'電梯 3分鐘',fare:'¥0',transfer:'同棟樓'},
@@ -241,7 +242,7 @@ let days=[
 ['🇯🇵 16:00','📦 回酒店整理戰利品','開箱看看有沒有重複，拍下收據'],
 ['🇯🇵 18:30','🍽️ 晚餐：池袋壽司 - 2 選 1 或兩個都去','① 壽司郎 池袋東口店：迴轉壽司 ¥120 /盤起，5個人約 ¥6,000-¥8,000 (原先嗰間，保留) ② 立喰さくら寿司 (圖一第 2 名)：池袋站，企食壽司，站立式壽司店，以極低價格的握壽司聞名，質量新鮮。當地人最愛壽司店 TOP5 第 2 名，記得帶大餐急救 (現金)']
 ]},
-{date:'1月2日 (六)',title:'搶福袋 第2天 - 澀谷 + 最後一晚清江苑',emoji:'🍄',nextTrans:{route:'Prince → Sunshine City，最後掃貨',time:'走路 5分鐘，10:00 出發',fare:'¥0，走路',transfer:'不用坐車'},legs:[
+{date:'1月2日 (六)',title:'搶福袋 第2天 - 澀谷 + 最後一晚清江苑',emoji:'🍄',legs:[
 {route:'Prince → 池袋站',time:'走路 5分鐘',fare:'¥0',transfer:'不用坐車'},
 {route:'池袋站 F09 → 澀谷站 F14',time:'16分鐘，副都心線',fare:'¥209 /人',transfer:'不用換車，坐急行往元町・中華街方向'},
 {route:'澀谷站 F14 → 澀谷 PARCO',time:'走路 1分鐘',fare:'¥0',transfer:'PARCO 出口就到'},
@@ -263,22 +264,20 @@ let days=[
 ['🇯🇵 16:00','🟩 回池袋 - 池袋 PARCO 我的世界','INFOLENS GEEK SHOP，福袋 ¥5,500 起'],
 ['🇯🇵 16:30','🚇 地鐵：澀谷 → 池袋','副都心線，16分鐘，¥209 /人，坐往和光市方向'],
 ['🇯🇵 18:00','🍽️ 晚餐：最後一晚大餐 - 清江苑 池袋東口店','高級套餐 ¥3,880，小學生半價。A5 伊萬里牛，50+種任吃。'],
-['🇯🇵 20:00','🧳 分類行李，不要超重','收好行李箱，明天回程']
+['🇯🇵 20:00','🧳 分類行李，不要超重','今晚一定要收好行李箱，明天 07:00 就要出發去機場，唔好留到朝早先收']
 ]},
-{date:'1月3日 (日)',title:'回程日 + 最後掃貨',emoji:'✈️',nextTrans:{route:'沒有下一個行程，行程結束',time:'-',fare:'-',transfer:'記得檢查行李，不要漏東西'},legs:[
-{route:'Prince → Sunshine City',time:'走路 5分鐘',fare:'¥0',transfer:'不用坐車'},
-{route:'Sunshine City → 高島屋 / 大丸',time:'走路 8分鐘',fare:'¥0',transfer:'不用坐車'},
-{route:'池袋周邊 → Sunshine City ALPA 2F 咖啡',time:'走路 5分鐘',fare:'¥0',transfer:'不用坐車'},
-{route:'Prince → 羽田機場第3航廈',time:'45-55分鐘，叫車，13:00 出發',fare:'約 ¥9,000-¥12,000 /輛',transfer:'不用換車，Prince 門口上車，羽田門口下車，叫 Alphard'},
-{route:'羽田機場 → 江戶小路 (機場 3F)',time:'走路 5分鐘',fare:'¥0',transfer:'機場裡面走路'}
+{date:'1月3日 (日)',title:'回程日 · 07:00 出發去機場 · 10:00 飛返香港',emoji:'✈️',legs:[
+{route:'Prince 門口 → 羽田機場第3航廈',time:'45-60分鐘，07:00 (🇯🇵) 出發，約 08:00 到達',fare:'約 ¥9,000-¥12,000 /輛',transfer:'不用換車，Prince 門口上車，羽田門口下車，叫 Alphard'},
+{route:'羽田機場第3航廈 → 辦理登機 + 寄行李',time:'約 30-45分鐘，08:00-08:45 (🇯🇵)',fare:'¥0',transfer:'先寄行李，再過安檢同出境'},
+{route:'出境後 → 登機閘口',time:'09:15 (🇯🇵) 前到閘口等',fare:'¥0',transfer:'唔好行太遠，預早去閘口'}
 ],items:[
-['🇯🇵 08:00','🍳 早餐：Prince 早餐','吃飽一點，機場那餐很貴'],
-['🇯🇵 09:00','🧳 收行李 + 退房','11:00 前退房'],
-['🇯🇵 10:00','🐰 最後去 Sunshine City - Sylvanian','10:00 開門'],
-['🇯🇵 11:00','🛍️ 最後掃貨','1月3日 才開：高島屋、大丸、松屋、東武、GINZA SIX'],
-['🇯🇵 12:00','🍽️ 午餐：Sunshine City ALPA 2F 咖啡','Starbucks / 上島珈琲店'],
-['🇯🇵 13:00','🚕 叫車：池袋 → 羽田','45-55分鐘，約 ¥9,000-¥12,000 /輛'],
-['🇯🇵 14:30','🍽️ 晚餐：羽田機場 3F 江戶小路','利久牛舌 ¥1,800 / 天丼 ¥900']
+['🇯🇵 06:00','⏰ 起身 + 最後收行李','檢查護照、銀包、手機、充電器、戰利品有冇漏。行李箱鎖好，唔好超重'],
+['🇯🇵 06:30','🍳 簡單早餐 + 退房','喺酒店食少少就好，或者便利店買飯糰。06:45 前退房，拎齊行李落大堂等車'],
+['🇯🇵 07:00','🚕 叫車：Prince → 羽田機場','準時 07:00 出發，車程約 45-60分鐘，約 ¥9,000-¥12,000 /輛。記得提早一晚預約 Alphard'],
+['🇯🇵 08:00','🛬 到達羽田機場第3航廈','約 08:00 到達，馬上去辦理登機同寄行李，唔好先去買嘢'],
+['🇯🇵 08:45','🛂 過安檢 + 出境','寄完行李就過安檢、出境，預留時間，唔好拖到最後'],
+['🇯🇵 09:15','🚪 去登機閘口等候','09:15 前到閘口，買水、去洗手間都可以，但唔好行太遠'],
+['🇯🇵 10:00','✈️ 起飛返香港','10:00 (🇯🇵 日本時間) 起飛，拜拜東京！']
 ]}
 ];
 let hanakoAll=[
@@ -299,8 +298,8 @@ let foods=[
 {date:'12月30日 哈利波特',lunch:'🍳 Dormy 早餐 7:00-10:00 (🇯🇵) + Backlot Cafe ¥1,980',dinner:'🍖 肉屋台所 ¥2,980 吃到飽',note:'早餐不要趕'},
 {date:'12月31日 Puroland + 淺草寺',lunch:'🎀 Puroland Food Court，Hello Kitty 咖哩飯 ¥1,450',dinner:'🍜 無敵家拉麵 ¥950-¥1,200',note:'午餐 12:00 前吃，下午去淺草寺，晚上抽花子君'},
 {date:'1月1日 搶福袋',lunch:'🍜 Sunshine City 美食街，章魚燒 ¥680',dinner:'🍣 壽司郎 ¥120 /盤起 (保留) + 🍣 立喰さくら寿司 (第2名，池袋站，企食壽司，以極低價格的握壽司聞名)',note:'晚餐兩個放埋一齊，任揀，兩個都喺池袋附近'},
-{date:'1月2日 澀谷',lunch:'🍔 澀谷 PARCO 美食街，KINTAN ¥1,500',dinner:'🍖 清江苑 池袋東口店，高級套餐 ¥3,880，小學生半價',note:'最後一晚大餐'},
-{date:'1月3日 回程',lunch:'🍳 Prince 早餐 + 咖啡',dinner:'✈️ 羽田機場，利久牛舌 ¥1,800',note:'留肚子吃機場那餐'}
+{date:'1月2日 澀谷',lunch:'🍔 澀谷 PARCO 美食街，KINTAN ¥1,500',dinner:'🍖 清江苑 池袋東口店，高級套餐 ¥3,880，小學生半價',note:'最後一晚大餐，食完返酒店收行李'},
+{date:'1月3日 回程',lunch:'✈️ 飛機餐 / 機場簡單早餐',dinner:'🏠 返到香港再食',note:'07:00 出發去機場，08:00 到羽田，10:00 起飛，早餐食少少就好'}
 ];
 let dayTips={
 day0:`<h2>✈️ 12月27日 晚機 + 叫車</h2><div class="tipBox"><h4>🌡️ 氣溫預測</h4>8°C / 1°C，多雲，體感 -1°C，晚上很冷，穿厚一點。</div><div class="tipBox"><h4>🏪 FamilyMart TOP20</h4>酒店樓下買：Famichiki 骨付雞 ¥248、北海道起司舒芙蕾 ¥360、香脆炸雞 ¥220、脆皮竹輪蝦天婦羅 ¥150。</div><div class="tipBox"><h4>📍 景點</h4>羽田機場第3航廈：先買 Welcome Suica，再去叫車上車區。</div>`,
@@ -309,8 +308,8 @@ day2:`<h2>👩‍🚒 12月29日 KidZania</h2><div class="tipBox"><h4>🌡️ �
 day3:`<h2>🧙 12月30日 哈利波特</h2><div class="tipBox"><h4>🌡️ 氣溫預測</h4>9°C / 2°C，多雲，體感 0°C。</div><div class="tipBox"><h4>📍 景點</h4>哈利波特製片廠：大廳 → 斜角巷 → 禁忌森林 → 9¾月台。</div>`,
 day4:`<h2>🎀 12月31日 Puroland + 淺草寺</h2><div class="tipBox"><h4>🌡️ 氣溫預測</h4>8°C / 1°C，體感 -1°C，晚上跨年最冷。</div><div class="tipBox"><h4>⛩️ 淺草寺 + 雷門</h4>16:30 (🇯🇵) 去淺草，雷門拍照 → 仲見世 → 淺草寺本堂。18:00 前回酒店。</div>`,
 day5:`<h2>🧧 1月1日 搶福袋</h2><div class="tipBox"><h4>🌡️ 氣溫預測</h4>9°C / 2°C，晴，體感 0°C，06:00 排隊最冷。</div><div class="tipBox"><h4>🍣 晚餐第2名</h4>立喰さくら寿司：池袋站，企食壽司，以極低價格的握壽司聞名，質量新鮮。壽司郎保留，兩個都喺池袋。</div><div class="tipBox"><h4>📍 景點</h4>Sunshine City：Sanrio 福袋。Sylvanian：ALPA 2F。</div>`,
-day6:`<h2>🍄 1月2日 澀谷</h2><div class="tipBox"><h4>🌡️ 氣溫預測</h4>10°C / 3°C，晴，體感 1°C。</div><div class="tipBox"><h4>📍 景點</h4>Nintendo TOKYO：PARCO 6F。DORAEMON STORE：5F。</div>`,
-day7:`<h2>✈️ 1月3日 回程</h2><div class="tipBox"><h4>🌡️ 氣溫預測</h4>9°C / 2°C，多雲，體感 0°C。</div><div class="tipBox"><h4>📍 景點</h4>Sunshine City：最後去 Sylvanian。羽田機場 3F 江戶小路。</div>`
+day6:`<h2>🍄 1月2日 澀谷</h2><div class="tipBox"><h4>🌡️ 氣溫預測</h4>10°C / 3°C，晴，體感 1°C。</div><div class="tipBox"><h4>🧳 今晚收行李</h4>明天 07:00 就要出發去機場，今晚食完清江苑返酒店就要收好全部行李。</div><div class="tipBox"><h4>📍 景點</h4>Nintendo TOKYO：PARCO 6F。DORAEMON STORE：5F。</div>`,
+day7:`<h2>✈️ 1月3日 回程日</h2><div class="tipBox"><h4>🌡️ 氣溫預測</h4>9°C / 2°C，多雲，體感 0°C，朝早出門好凍，著厚啲。</div><div class="tipBox"><h4>⏰ 最重要時間</h4>06:00 起身，06:45 退房落大堂，07:00 準時上車，約 08:00 到羽田，10:00 起飛返香港。</div><div class="tipBox"><h4>📍 提醒</h4>護照、銀包、手機唔好漏喺酒店。去到機場先寄行李，唔好先去買嘢。</div>`
 };
 let fukus=[
 {name:'🎀 Sanrio 福袋',price:'¥4,990',desc:'Hello Kitty / Kuromi 最搶手',tip:'Sunshine City 店買'},
@@ -332,34 +331,34 @@ let shops=[
 {name:'🟩 我的世界',price:'¥5,500-¥22,000',desc:'福袋特別版 5套限定',tip:'池袋 PARCO 店',cls:'mcCard'},
 {name:'🐰 Sylvanian Family',price:'¥440 起',desc:'わくわく組合 ¥6,600 / ¥15,000',tip:'Sunshine City ALPA 2F',cls:'sylCard'}
 ];
-let checks=['買 Chiikawa Park 票','買 哈利波特票','買 KidZania 票 - 已買！','買 Puroland e-Passport + 來場預約','買福袋預約','換日圓 + 帶信用卡 + 買 Welcome Suica','下載 App：GO Taxi、Google Maps','收行李：厚外套、暖暖包、摺疊椅、充電寶、圍巾、手套、帽子','👻 花子君重點 [1/2] 12月28日 09:00 Animate','👻 花子君重點 [2/2] 12月31日 19:00-19:30 くじとも','🥩 燒肉 King：12月28日 18:30 南池袋店，預約 5人','🍽️ 美食：12月28日 燒肉 King、12月30日 哈利波特午餐、1月2日 清江苑','🚇 地鐵：12月29日 豐洲、1月2日 澀谷，買 Welcome Suica','🚕 叫車：12月27日 羽田 22:45、12月30日 豐島園、12月31日 Puroland、1月3日 羽田，提早 1 天預約 Alphard','⛩️ 淺草寺：12月31日 16:30 去雷門 + 淺草寺，18:00 前回酒店','🍄 瑪利歐：1月2日 澀谷 PARCO 6F，09:30 拿整理券','🟩 我的世界：1月2日 池袋 PARCO 買福袋'];
-let popData={dormy:`<h2>🏨 Dormy Inn 池袋</h2><p>📍 東池袋 3-11-11<br>🕐 15:00 入住 / 11:00 退房 (🇯🇵)</p><p>♨️ 溫泉 15:00 - 隔天 01:00 (🇯🇵)</p>`,prince:`<h2>🏨 Sunshine City Prince</h2><p>📍 東池袋 3-1-5<br>🕐 15:00 入住 / 11:00 退房 (🇯🇵)</p>`};
+let checks=['買 Chiikawa Park 票','買 哈利波特票','買 KidZania 票 - 已買！','買 Puroland e-Passport + 來場預約','買福袋預約','換日圓 + 帶信用卡 + 買 Welcome Suica','下載 App：GO Taxi、Google Maps','收行李：厚外套、暖暖包、摺疊椅、充電寶、圍巾、手套、帽子','👻 花子君重點 [1/2] 12月28日 09:00 Animate','👻 花子君重點 [2/2] 12月31日 19:00-19:30 くじとも','🥩 燒肉 King：12月28日 18:30 南池袋店，預約 5人','🍽️ 美食：12月28日 燒肉 King、12月30日 哈利波特午餐、1月2日 清江苑','🚇 地鐵：12月29日 豐洲、1月2日 澀谷，買 Welcome Suica','🚕 叫車：12月27日 羽田 22:45、12月30日 豐島園、12月31日 Puroland、1月3日 07:00 Prince 去羽田，提早 1 天預約 Alphard','⛩️ 淺草寺：12月31日 16:30 去雷門 + 淺草寺，18:00 前回酒店','🍄 瑪利歐：1月2日 澀谷 PARCO 6F，09:30 拿整理券','🟩 我的世界：1月2日 池袋 PARCO 買福袋'];
+let popData={dormy:`<h2>🏨 Dormy Inn 池袋</h2><p>📍 東池袋 3-11-11<br>🕐 15:00 入住 / 11:00 退房 (🇯🇵)</p><p>♨️ 溫泉 15:00 - 隔天 01:00 (🇯🇵)</p>`,prince:`<h2>🏨 Sunshine City Prince</h2><p>📍 東池袋 3-1-5<br>🕐 15:00 入住 / 11:00 退房 (🇯🇵)</p><p>🚕 1月3日 07:00 (🇯🇵) 出發去羽田，約 08:00 到，10:00 起飛返香港</p>`};
 let gachaPool=[
-{series:'花子君',pic:'👻',name:'花子君 夢幻中華風',rare:'SSR',chance:3,color:'#7B61C9',img:'花子君'},
-{series:'花子君',pic:'💜',name:'司 化貓',rare:'SR',chance:4,color:'#7B61C9',img:'司'},
-{series:'花子君',pic:'💙',name:'普 化貓',rare:'SR',chance:4,color:'#7B61C9',img:'普'},
-{series:'Chiikawa',pic:'🐰',name:'吉伊卡哇',rare:'SSR',chance:3,color:'#FF8FA3',img:'吉伊卡哇'},
-{series:'Chiikawa',pic:'🐹',name:'烏薩奇',rare:'SR',chance:4,color:'#FF8FA3',img:'烏薩奇'},
-{series:'Chiikawa',pic:'🐱',name:'小八貓',rare:'SR',chance:4,color:'#FF8FA3',img:'小八'},
-{series:'瑪利歐',pic:'🍄',name:'瑪利歐 公仔',rare:'SSR',chance:3,color:'#E52521',img:'瑪利歐'},
-{series:'哆啦A夢',pic:'🔵',name:'哆啦A夢 任意門',rare:'SSR',chance:3,color:'#0093DD',img:'哆啦A夢'},
-{series:'我的世界',pic:'🟩',name:'Creeper 鬧鐘燈',rare:'SSR',chance:3,color:'#44A844',img:'Creeper'},
-{series:'三麗鷗',pic:'🎀',name:'Hello Kitty 福袋',rare:'SSR',chance:3,color:'#FF5DA2',img:'Kitty'},
-{series:'三麗鷗',pic:'💜',name:'Kuromi 福袋',rare:'SR',chance:4,color:'#FF5DA2',img:'Kuromi'},
-{series:'景色',pic:'⛩️',name:'淺草寺 雷門',rare:'SSR',chance:3,color:'#D9480F',img:'雷門'},
-{series:'景色',pic:'🌇',name:'Sunshine 60 展望台',rare:'SR',chance:4,color:'#FF8C00',img:'展望台'},
-{series:'景色',pic:'🏙️',name:'澀谷 PARCO 夜景',rare:'SR',chance:4,color:'#0093DD',img:'澀谷'},
-{series:'景色',pic:'🎀',name:'Puroland 彩虹樂園',rare:'SR',chance:4,color:'#FF5DA2',img:'Puroland'},
-{series:'景色',pic:'🧙',name:'哈利波特 製片廠',rare:'SR',chance:4,color:'#7B61C9',img:'哈利波特'},
-{series:'美食',pic:'🥩',name:'燒肉 King 豪華套餐',rare:'SSR',chance:3,color:'#D9480F',img:'燒肉'},
-{series:'美食',pic:'🍜',name:'無敵家 拉麵',rare:'SR',chance:4,color:'#FF8C00',img:'拉麵'},
-{series:'美食',pic:'🍣',name:'壽司郎 迴轉壽司',rare:'SR',chance:4,color:'#FF5DA2',img:'壽司'},
-{series:'美食',pic:'🍣',name:'立喰さくら寿司 (第2名)',rare:'SSR',chance:3,color:'#FF5DA2',img:'立喰壽司'},
-{series:'美食',pic:'🍳',name:'Chiikawa 蛋包飯',rare:'SR',chance:4,color:'#FF8FA3',img:'蛋包飯'},
-{series:'美食',pic:'🍺',name:'奶油啤酒',rare:'SR',chance:4,color:'#FFC65C',img:'奶油啤酒'},
-{series:'美食',pic:'🐙',name:'築地銀 章魚燒',rare:'R',chance:4,color:'#FF8C00',img:'章魚燒'},
-{series:'美食',pic:'🍗',name:'Famichiki 骨付雞',rare:'SR',chance:4,color:'#FF8C00',img:'全家 TOP20'},
-{series:'美食',pic:'🍖',name:'清江苑 和牛燒肉',rare:'SR',chance:4,color:'#D9480F',img:'和牛'}
+{series:'花子君',pic:'👻',name:'花子君 夢幻中華風',rare:'SSR',chance:3},
+{series:'花子君',pic:'💜',name:'司 化貓',rare:'SR',chance:4},
+{series:'花子君',pic:'💙',name:'普 化貓',rare:'SR',chance:4},
+{series:'Chiikawa',pic:'🐰',name:'吉伊卡哇',rare:'SSR',chance:3},
+{series:'Chiikawa',pic:'🐹',name:'烏薩奇',rare:'SR',chance:4},
+{series:'Chiikawa',pic:'🐱',name:'小八貓',rare:'SR',chance:4},
+{series:'瑪利歐',pic:'🍄',name:'瑪利歐 公仔',rare:'SSR',chance:3},
+{series:'哆啦A夢',pic:'🔵',name:'哆啦A夢 任意門',rare:'SSR',chance:3},
+{series:'我的世界',pic:'🟩',name:'Creeper 鬧鐘燈',rare:'SSR',chance:3},
+{series:'三麗鷗',pic:'🎀',name:'Hello Kitty 福袋',rare:'SSR',chance:3},
+{series:'三麗鷗',pic:'💜',name:'Kuromi 福袋',rare:'SR',chance:4},
+{series:'景色',pic:'⛩️',name:'淺草寺 雷門',rare:'SSR',chance:3},
+{series:'景色',pic:'🌇',name:'Sunshine 60 展望台',rare:'SR',chance:4},
+{series:'景色',pic:'🏙️',name:'澀谷 PARCO 夜景',rare:'SR',chance:4},
+{series:'景色',pic:'🎀',name:'Puroland 彩虹樂園',rare:'SR',chance:4},
+{series:'景色',pic:'🧙',name:'哈利波特 製片廠',rare:'SR',chance:4},
+{series:'美食',pic:'🥩',name:'燒肉 King 豪華套餐',rare:'SSR',chance:3},
+{series:'美食',pic:'🍜',name:'無敵家 拉麵',rare:'SR',chance:4},
+{series:'美食',pic:'🍣',name:'壽司郎 迴轉壽司',rare:'SR',chance:4},
+{series:'美食',pic:'🍣',name:'立喰さくら寿司 (第2名)',rare:'SSR',chance:3},
+{series:'美食',pic:'🍳',name:'Chiikawa 蛋包飯',rare:'SR',chance:4},
+{series:'美食',pic:'🍺',name:'奶油啤酒',rare:'SR',chance:4},
+{series:'美食',pic:'🐙',name:'築地銀 章魚燒',rare:'R',chance:4},
+{series:'美食',pic:'🍗',name:'Famichiki 骨付雞',rare:'SR',chance:4},
+{series:'美食',pic:'🍖',name:'清江苑 和牛燒肉',rare:'SR',chance:4}
 ];
 let allMissions=[
 {id:'m1',name:'📅 看完每日行程',desc:'點開任意 1 天',reward:1,action:'days'},
@@ -389,11 +388,10 @@ function updateCheck(){let done=document.querySelectorAll('.check.done').length;
 function calcMoney(){let n=parseInt(document.getElementById('people').value)||5;let totalFlight=38605, hotel1=10366, hotel2=10851, ins=166*n;let per=7721+Math.round(10366/4)+Math.round(10851/4)+166;document.getElementById('moneyResult').innerHTML=`✈️ 機票：$38,605 / ${n}人 = 每人 $7,721<br>🏨 酒店1：$10,366 / 4 = 每人 $2,592<br>🏨 酒店2：$10,851 / 4 = 每人 $2,713<br>🛡️ 保險：$166 x ${n} = $${ins}<br><b>全團總支出：$${(totalFlight+hotel1+hotel2+ins).toLocaleString()}<br>每人基本：$${per.toLocaleString()}<br>🥩 燒肉 King 12月28日：約 ¥23,187<br>🚇 地鐵每人：約 ¥1,100-¥1,500<br>🚕 叫車：約 ¥30,000 /輛<br>🍽️ 美食每人：約 ¥20,000-¥32,000 (8天)</b>`;completeMissionByAction('money');}
 function openPop(id){let box=document.getElementById('popupBox');let closeBtn=`<button class="popupClose" onclick="closePop()">❌</button>`;if(popData[id]) box.innerHTML=closeBtn+popData[id]+`<button class="big" onclick="closePop()">關閉</button>`;else if(dayTips[id]) box.innerHTML=closeBtn+dayTips[id]+`<button class="big" onclick="closePop()">關閉</button>`;document.getElementById('popup').classList.add('open');}
 function openTodayTrans(i){let d=days[i];let box=document.getElementById('popupBox');box.innerHTML=`<button class="popupClose" onclick="closePop()">❌</button><h2>🚇 今天交通行程 - ${d.date}</h2><p style="font-size:11px;color:#0093DD">🇯🇵 以下全部係日本時間 · 每一個地方去下一個地方</p><div class="transportBox"><h4>🚇 本日交通超詳細 - 每一段</h4>${d.legs.map(l=>`<div class="leg"><b>${l.route}</b><br>時間：${l.time} | 車費：${l.fare}<br>換車：${l.transfer}</div>`).join('')}</div><p style="font-size:12px;color:#888">地鐵優先，不行就叫車。叫車用 GO Taxi App，叫 Alphard 大車。</p><button class="big" onclick="closePop()">關閉</button>`;document.getElementById('popup').classList.add('open');}
-function openNextTrans(i){openTodayTrans(i);}
 function closePop(){document.getElementById('popup').classList.remove('open');}
 function openGame(){gameTab='mission';renderGame();}
 function renderGame(){let box=document.getElementById('popupBox');let doneM=dailyMissions.filter(m=>m.done).length;let today=new Date();let dateStr=today.getFullYear()+'/'+(today.getMonth()+1)+'/'+today.getDate();let html=`<button class="popupClose" onclick="closePop()">❌</button><div class="gachaCard"><h2>🎮 東京抽卡大冒險</h2><p style="font-size:12px;color:#666">📅 今日任務 ${dateStr} · 每日隨機 3 個 · 聽日會刷新<br>做任務賺抽卡券 · 景色 + 美食都可以抽 · 卡池合共 ${gachaPool.length} 張</p><p>🎟️ 抽卡券：<b id="ticketCount">${tickets}</b> 張 · 已抽：<b>${myCards.length}</b> 張 · 今日任務：${doneM}/3</p><div class="gameTabs"><button class="${gameTab==='mission'?'active':''}" onclick="gameTab='mission';renderGame()">📋 今日任務</button><button class="${gameTab==='draw'?'active':''}" onclick="gameTab='draw';renderGame()">🎲 抽卡</button><button class="${gameTab==='collection'?'active':''}" onclick="gameTab='collection';renderGame()">📦 可愛圖鑑</button></div><div id="gameContent">`;if(gameTab==='mission'){html+=`<p style="font-size:12px;text-align:left">今日隨機抽咗 3 個任務，做完自動加券。聽日會重新抽過 3 個新任務。</p>`+dailyMissions.map(m=>`<div class="missionRow ${m.done?'done':''}"><div><b>${m.name}</b><br><span style="color:#888">${m.desc}</span><br>獎勵：🎟️ ${m.reward} 張</div><button class="missionBtn ${m.done?'done':''}">${m.done?'已完成 ✅':'未完成'}</button></div>`).join('');}if(gameTab==='draw'){html+=`<div class="gachaResult" id="gachaResult">👻 點下面開始抽卡</div><div id="gachaList"></div><button class="big" onclick="drawGacha(1)">🎲 抽 1 次 (用 1 張券)</button><button class="big" style="background:#7B61C9" onclick="drawGacha(10)">🎲 10 連抽 (用 10 張券，必中 SR 以上)</button><p style="font-size:11px;color:#888">新增：立喰さくら寿司 (第2名) / Famichiki 骨付雞</p>`;}if(gameTab==='collection'){let series=['花子君','Chiikawa','瑪利歐','哆啦A夢','我的世界','三麗鷗','景色','美食'];html+=series.map(s=>{let all=gachaPool.filter(c=>c.series===s);let got=myCards.filter(c=>c.series===s);let uniq=[...new Set(got.map(c=>c.name))];let isComplete=uniq.length>=all.length;return `<div class="cuteSeries ${isComplete?'complete':''}"><b>🌸 ${s} ${uniq.length}/${all.length} ${isComplete?'🏆 集齊！':''}</b><br>${all.map(c=>{let has=uniq.includes(c.name);return `<div class="cuteCard ${has?'got':'lock'}"><div class="pic">${has?c.pic:'❓'}</div><div class="cname">${has?c.name:'???'}</div><div class="crare">${c.rare}</div></div>`}).join('')}</div>`}).join('');}html+=`</div></div>`;box.innerHTML=html;document.getElementById('popup').classList.add('open');}
-function drawGacha(n){if(tickets<n){alert('抽卡券不夠！去做今日任務賺券');gameTab='mission';renderGame();return;}tickets-=n;let results=[];for(let i=0;i<n;i++){let r=Math.random()*100;let total=gachaPool.reduce((a,c)=>a+c.chance,0);let acc=0;let pick=gachaPool[gachaPool.length-1];for(let p of gachaPool){acc+=p.chance;if(r/100*total<acc){pick=p;break;}}results.push(pick);myCards.push(pick);}if(n===10 && !results.some(c=>c.rare==='SR'||c.rare==='SSR')){let sr=gachaPool.find(c=>c.rare==='SR');results[9]=sr;myCards.push(sr);}let res=document.getElementById('gachaResult');let list=document.getElementById('gachaList');if(res){res.innerHTML=results.map(c=>c.pic).join(' ');list.innerHTML=results.map(c=>`<div class="cuteCard got"><div class="pic" style="font-size:44px">${c.pic}</div><div class="cname">${c.name}</div><div class="crare">[${c.rare}] ${c.series}</div><div style="font-size:10px;color:#888">📷 ${c.img}</div></div>`).join('');let tc=document.getElementById('ticketCount');if(tc) tc.innerText=tickets;}}
+function drawGacha(n){if(tickets<n){alert('抽卡券不夠！去做今日任務賺券');gameTab='mission';renderGame();return;}tickets-=n;let results=[];for(let i=0;i<n;i++){let total=gachaPool.reduce((a,c)=>a+c.chance,0);let r=Math.random()*total;let acc=0;let pick=gachaPool[gachaPool.length-1];for(let p of gachaPool){acc+=p.chance;if(r<acc){pick=p;break;}}results.push(pick);}if(n===10 && !results.some(c=>c.rare==='SR'||c.rare==='SSR')){results[9]=gachaPool.find(c=>c.rare==='SR');}results.forEach(c=>myCards.push(c));let res=document.getElementById('gachaResult');let list=document.getElementById('gachaList');if(res){res.innerHTML=results.map(c=>c.pic).join(' ');list.innerHTML=results.map(c=>`<div class="cuteCard got"><div class="pic" style="font-size:44px">${c.pic}</div><div class="cname">${c.name}</div><div class="crare">[${c.rare}] ${c.series}</div></div>`).join('');let tc=document.getElementById('ticketCount');if(tc) tc.innerText=tickets;}}
 renderDays();renderHanako();renderFood();renderFuku();renderCheck();calcMoney();
 </script>
 </body>
